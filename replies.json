@@ -1,4 +1,9 @@
 {
   "_how": "리뷰 답장 원본. 관리자 앱(Apps Script)이 쓴다. 키는 시트 기기 정보 칸 끝 답장 번호(XXXX-XXXX), text에 답. config Actions가 30분마다 검사해 pknu-notice-config/replies.json으로 옮긴다. 리뷰 원문은 적지 않는다.",
-  "replies": {}
+  "replies": {
+    "XEHE-B2HE": {
+      "text": "안녕하세요, 부경대 공지사항 알리미입니다.\n\n소중한 리뷰 남겨 주셔서 감사합니다. 앞으로도 편하게 쓰실 수 있도록 다듬어 가겠습니다.",
+      "date": "2026-12-18"
+    }
+  }
 }
